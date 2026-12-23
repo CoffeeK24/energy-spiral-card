@@ -1989,3 +1989,12 @@ class EnergySpiralCardEditor extends HTMLElement {
 
 customElements.define('energy-spiral-card', EnergySpiralCard);
 customElements.define('energy-spiral-card-editor', EnergySpiralCardEditor);
+
+window.customCards = window.customCards || [];
+window.customCards.push({
+  type: 'energy-spiral-card',
+  name: 'Energy Spiral Card',
+  description: 'Interactive radial & dial energy/power card for Home Assistant (HACS).',
+  preview: true
+});
+
