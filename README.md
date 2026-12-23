@@ -1,6 +1,12 @@
 # energy-spiral-card
 Interactive radial & dial energy/power card for Home Assistant (HACS) with optional bidirectional Grid, Solar & Battery flows.
 
+## Screenshots
+
+| Home Orbit | Level 2 Drill-down | Level 3 Detail |
+| :---: | :---: | :---: |
+| ![Home Orbit](docs/home-orbit.png) | ![Level 2](docs/level_2.png) | ![Level 3](docs/level_3.png) |
+
 
 # Energy Spiral Card
 
