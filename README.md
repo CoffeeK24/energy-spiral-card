@@ -24,7 +24,7 @@ Features animated flow lines, multi-level drill-down with 180° side-by-side dia
 
 1. Open **HACS** in Home Assistant.
 2. Click the three dots (`⋮`) in the top right → **Custom repositories**.
-3. Paste the URL of this repository: `[https://github.com/CoffeeK24/energy-spiral-card](https://github.com/CoffeeK24/energy-spiral-card)`
+3. Paste the URL of this repository: `https://github.com/CoffeeK24/energy-spiral-card`
 4. Select category **Dashboard** (or **Lovelace**) and click **Add**.
 5. Search for **Energy Spiral Card** and click **Download**.
 
@@ -68,6 +68,11 @@ nodes:
         icon: mdi:television
         color: "#2ecc71"
 ```
+
+## Support
+
+If you find **Energy Spiral Card** useful, you can buy me a coffee:
+[Buy Me a Coffee](https://www.buymeacoffee.com/CoffeeK24)
 
 ## License
 
