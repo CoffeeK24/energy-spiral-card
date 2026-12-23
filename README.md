@@ -86,7 +86,7 @@ nodes:
 ```
 
 ## Support
-If you find **Energy Spiral Card** useful, you can buy me a coffee:
+If you find **Energy Spiral Card** useful, you can
 
 <a href="https://buymeacoffee.com/CoffeeK24" target="_blank" rel="noopener">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="44">
