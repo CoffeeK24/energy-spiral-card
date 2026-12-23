@@ -3,9 +3,6 @@ Interactive radial & dial energy/power card for Home Assistant (HACS) with optio
 
 ## Screenshots
 
-
-## Screenshots
-
 ### Home Orbit
 ![Home Orbit](home_v2.png)
 
