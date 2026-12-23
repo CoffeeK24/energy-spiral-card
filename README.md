@@ -4,7 +4,7 @@ Interactive radial & dial energy/power card for Home Assistant (HACS) with optio
 ## Screenshots
 
 
-[Home](https://raw.githubusercontent.com/CoffeeK24/energy-spiral-card/main/home-orbit.png)
+![Home](https://raw.githubusercontent.com/CoffeeK24/energy-spiral-card/main/home-orbit.png)
 [Level_2](https://raw.githubusercontent.com/CoffeeK24/energy-spiral-card/main/level_2.png)
 [Level_3](https://raw.githubusercontent.com/CoffeeK24/energy-spiral-card/main/level_3.png)
 
